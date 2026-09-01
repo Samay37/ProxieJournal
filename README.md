@@ -1,50 +1,61 @@
-# Welcome to your Expo app 👋
+# ProxieJournal
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+An offline-first personal journal mobile application built with React Native and Expo.
 
-## Get started
+## Features
 
-1. Install dependencies
+- Create, edit and delete journal entries
+- Add title, body, timestamps and tags
+- Search entries and tags
+- Record voice notes
+- Play, replace and remove voice notes
+- Capture images using the camera
+- Select images from the gallery
+- Attach files and PDF documents
+- Preview attached images
+- Local SQLite database
+- Offline-first functionality
+- Sync status support
+- Clear local data from Settings
 
-   ```bash
-   npm install
-   ```
+## Technology Used
 
-2. Start the app
+- React Native
+- Expo
+- Expo Router
+- TypeScript
+- Expo SQLite
+- Expo Audio
+- Expo File System
+- Expo Image Picker
+- Expo Document Picker
+- Ionicons
 
-   ```bash
-   npx expo start
-   ```
+## Getting Started
 
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+### 1. Install dependencies
 
 ```bash
-npm run reset-project
-```
+npm install
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## Screenshots
 
-## Learn more
+Screenshots of the ProxieJournal application:
 
-To learn more about developing your project with Expo, look at the following resources:
+### Journal Home
+Add screenshot here.
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+### Create / Edit Entry
+Add screenshot here.
 
-## Join the community
+### Audio Recording
+Add screenshot here.
 
-Join our community of developers creating universal apps.
+### Image Attachment
+Add screenshot here.
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+### File / PDF Attachment
+Add screenshot here.
+
+### Settings
+Add screenshot here.
